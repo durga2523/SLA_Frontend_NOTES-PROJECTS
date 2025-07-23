@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        body{
+            padding-bottom: 5000px;
+            }
+         .mainboxesposition{
+            background-color: antiquewhite;
+            color: black;
+            padding: 10px;
+            display: flex;
+            position: relative;
+            z-index: -1;
+            
+        }
+        .positionboxes{
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            height: 200px;
+  }
+        .mainboxesposition div:nth-child(1){
+            background-color: black;
+        }
+        .mainboxesposition div:nth-child(2){
+            background-color: rgb(97, 3, 3);
+        }
+        .mainboxesposition div:nth-child(3){
+            background-color: rgb(2, 66, 35);
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            z-index: 2;
+        }
+        .mainboxesposition div:nth-child(4){
+            background-color: rgb(231, 207, 207);
+        }
+        .mainboxesposition div:nth-child(5){
+            background-color: rgb(203, 15, 181);
+            position: absolute;
+            bottom: -100px;
+            right: 0;
+            z-index: 1;
+        }
+        /* whenever using position mst be use z-index -1,1,2 */
+    </style>
+</head>
+<body>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+    <h1>Position Property</h1>
+        <div class="mainboxesposition">
+            <div class="positionboxes">1</div>
+            <div class="positionboxes">2</div>
+            <div class="positionboxes">3</div>
+            <div class="positionboxes">4</div>
+            <div class="positionboxes">5</div>
+           
+        </div>
+
+    
+</body>
+</html>

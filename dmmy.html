@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Learning Opportunities</title>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #1d2540;
+  color: white;
+  padding: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.auth a {
+  color: white;
+  text-decoration: none;
+}
+
+.join-btn {
+  background-color: #3aa6ff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.welcome {
+  color: #3aa6ff;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.subtext {
+  color: #cfd3e0;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.buttons button {
+  padding: 12px 20px;
+  margin-right: 15px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+}
+
+.quote-btn {
+  background-color: #3aa6ff;
+  color: white;
+}
+
+.learn-btn {
+  background-color: transparent;
+  border: 1px solid #3aa6ff;
+  color: #3aa6ff;
+}
+
+.hero-image {
+  position: relative;
+  margin-top: 20px;
+}
+
+.main-img {
+  width: 280px;
+  border-radius: 10px;
+}
+
+.overlap-img {
+  width: 150px;
+  position: absolute;
+  bottom: -20px;
+  left: -30px;
+  border-radius: 10px;
+  border: 5px solid white;
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">BrandName</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Product</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="auth">
+      <a href="#">Login</a>
+      <button class="join-btn">JOIN US →</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <p class="welcome">Welcome</p>
+      <h1>Best Learning <br> Opportunities</h1>
+      <p class="subtext">
+        We know how large objects will act,<br />
+        but things on a small scale
+      </p>
+      <div class="buttons">
+        <button class="quote-btn">Get Quote Now</button>
+        <button class="learn-btn">Learn More</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.pexels.com/photos/5212333/pexels-photo-5212333.jpeg" alt="Teacher" class="main-img" />
+      <img src="https://images.pexels.com/photos/762020/pexels-photo-762020.jpeg" alt="Student" class="overlap-img" />
+    </div>
+  </main>
+</body>
+</html>

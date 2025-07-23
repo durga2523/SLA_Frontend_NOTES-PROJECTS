@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple form</title>
+    <style>
+        body{
+           background-image: url(background2.avif);
+           text-align: center;
+        }
+        h1{
+            color: rgb(249, 246, 246);
+            border: 5px solid rgb(207, 230, 236);
+            background-color: rgb(22, 136, 162);
+            padding: 10px;
+            font-size: 50px;
+            font-style: italic;
+        }
+        .form label{
+            font-size: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Form</h1>
+    <div class="form">
+        <label > <b>Name </b></label>
+        
+        <input type="text" name="name" id="name" placeholder="Enter Name">
+        <br><br>
+        <label > <b>Email</b></label>
+        <input type="email" name="email" id="email" placeholder="......@gmail.com">
+        <br><br>
+        <label ><b> Gender</b></label>
+        <input type="radio" name="gender" id="gender">Male
+        <input type="radio" name="gender" id="gender">Female
+        <input type="radio" name="gender" id="gender">Ohers
+        <br><br>
+        <label ><b>Date of Birth</b> </label>
+        <input type="date" name="DOB" id="Dob">
+        <br><br>
+        <label ><b>File Upload</b></label>
+        <input type="file" name="fileup" id="fileup">
+        <br><br>
+        <label ><b>Comments</b> </label>
+        <textarea name="comment" id="comment" > your Comment...</textarea>
+    </div>
+    
+</body>
+</html>

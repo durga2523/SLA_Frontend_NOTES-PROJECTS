@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menubar</title>
+   <style>
+        header{
+            background-color:rgb(13, 19, 19);
+            /* padding: 10px; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .logo h2{
+            font-size: 36px;
+            color: white;
+            padding: 5px;
+        }
+        .logo span{
+            color: red;
+            font-style: italic;
+        }
+
+
+        .menubar ul li{
+            list-style-type: none;
+            display: inline-block;
+            padding: 10px;
+        }
+        .menubar ul li:hover{
+            background-color: aliceblue;
+            transition: all 0.5s ease-in-out;
+        }
+        .menubar ul li:hover a{
+            color: blueviolet;
+        }
+
+
+        .menubar ul li a{
+            text-decoration: none;
+            color: aliceblue;
+        }
+        .menubar .btn{
+            background-color: rgb(208, 48, 229);
+            border-radius: 10px;
+            padding: 8px;
+        }
+
+
+    </style>
+</head>
+<body>
+        <header>
+            <div class="logo">
+                <h2>Start <span>Up</span></h2>
+            </div>
+            <div class="menubar">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li class="btn"><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+        </header>
+</body>
+</html>

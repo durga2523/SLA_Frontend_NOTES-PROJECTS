@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+    <style>
+     body{
+            height: 500vh;
+        }
+        .sampledispalay li{
+            display: inline-block;
+            padding: 10px;
+        }
+
+
+        .mainbox{
+            background-color: blue;
+            padding: 10px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: row-reverse;
+            /* flex-wrap: wrap-reverse; */
+            /* flex-direction: column-reverse; */
+        }
+
+
+        .boxes{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid red;
+            width: 200px;
+        }
+        .mainbox div:nth-child(2){
+            background-color: antiquewhite;
+            color: black;
+            width: 100px;
+            height: 150px;
+            /* flex-grow: 2; */
+        }
+        .mainbox div:nth-child(3){
+            background-color: rgb(218, 142, 43);
+            color: black;
+            width: 200px;
+            height: 450px;
+        }
+        .mainbox div:nth-child(4){
+            background-color: rgb(97, 56, 3);
+            color: black;
+            width: 300px;
+            height: 250px;
+}
+
+
+
+
+        .mainboxgrid{
+            background-color: aquamarine;
+            padding: 10px;
+            display: grid;
+            /* grid-template-columns: auto auto auto auto auto auto; only 12 auto allow to enter*/
+            grid-template-columns: 200px 300px 400px;
+            grid-template-rows: 300px 500px 200px;
+            /* column-gap: 200px;
+            row-gap: 100px; */
+            gap: 100px;
+        }
+        .gridboxes{
+            background-color: blueviolet;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid red;
+            color: white;
+            text-align: center;
+        }
+</style>
+</head>
+<body>
+    <h1>display</h1>
+
+
+    <h1>Hello   <div style="display: inline;">World</div></h1>
+
+
+    <h1>Hello <b style="color: red; display: block;">World</b></h1>
+
+
+    <h1>Hii <span style="color: blueviolet; display: inline-block;">Team</span></h1>
+
+<ul class="sampledispalay">
+        <li>Home</li>
+        <li>Home2</li>
+    </ul>
+
+
+    <h1>Flex property</h1>
+    <div class="mainbox">
+            <div class="boxes">1</div>
+            <div class="boxes">2</div>
+            <div class="boxes">3</div>
+            <div class="boxes">4</div>
+           
+    </div>
+
+
+
+
+    <h1>Grid</h1>
+        <div class="mainboxgrid">
+            <div class="gridboxes">1</div>
+            <div class="gridboxes">2</div>
+            <div class="gridboxes">3</div>
+            <div class="gridboxes">4</div>
+            <div class="gridboxes">5</div>
+            <div class="gridboxes">6</div>
+            <div class="gridboxes">7</div>
+            <div class="gridboxes">8</div>
+            <div class="gridboxes">9</div>
+            <div class="gridboxes">10</div>
+            <div class="gridboxes">11</div>
+            <div class="gridboxes">12</div>
+        </div>
+
+</body>
+</html>

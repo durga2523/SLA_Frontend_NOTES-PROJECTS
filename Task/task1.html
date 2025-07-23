@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poster</title>
+    <style>
+        body{
+            background-color: rgb(21, 21, 63);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Page 1*/
+        .brand h1{
+            color: white;
+            padding: 10px;
+            margin-left: 40% ;
+
+        }
+        ul li{
+            list-style-type: none;
+            display: inline-block;
+            padding: 10px;
+            
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+        .menu ul li a{
+            padding: 10px;
+        }
+        ul li a:hover{
+            background-color:aqua;
+            transition: all 0.5s ease-in-out;
+        }
+        .login{
+            margin-right: 20%;
+        }
+        .login .log a{
+             padding: 10px;
+        }
+        .login .btn{
+            background-color: aqua;
+            border-radius: 5px;
+            }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+
+       /* main*/
+.main{
+    color: white;
+    margin: 5%;
+}
+       .welcome{
+color: aqua;
+       }
+       .title{
+        display: inline-block;
+        font-size: 50px;
+       }
+       .title span{
+        display: block;
+       }
+       
+       .button a{
+        text-decoration: none;
+        color: white;
+       }
+       .button .btn1{
+        background-color: aqua;
+        border-radius: 5px;
+         padding: 10px;
+       }
+        .button .btn2{
+            border: 2px solid aqua ;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+        }
+        .rightside{
+            width: 500px;
+            position: relative;
+            bottom: 200px;
+       
+        }
+        .rightside .child1{
+            border: none;
+            background-color: aquamarine;
+            padding: 50px;
+            width: 20px;
+            height: 20px;
+            position: absolute;
+            right: 0;
+            
+        }
+        .rightside img {
+           padding: 10px;
+
+        }
+        .rightside .child2{
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+      .rightside .child3{
+         position: absolute;
+            right: 200px;
+            /*right:-10px ;*/
+            top: 250px;
+            border: 7px solid white;
+         }
+         .heropage{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 170px;
+            
+         }
+         /* 
+         for mainbox
+         */
+         .mainbox{
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+         }
+         .mainbox h3{
+            font-size: 20px;
+            height: 50px;
+           
+         }
+      .box1{
+        border: 2px solid black ;
+        padding: 30px;
+        margin: 80px  ;
+        width: 250px;
+        height: 250px;
+        background-color: white;
+     }
+      .box2{
+        border: 2px solid black ;
+        padding: 30px;
+        margin: 80px  ;
+        width: 250px;
+        height: 250px;
+        background-color: white;
+     }
+      .box3{
+        border: 2px solid black ;
+        padding: 30px;
+       width: 250px;
+        height: 250px;
+        background-color: white;
+     }
+     
+     .box1 .line1 {
+       border: 2px solid red;
+       width: 60px;
+     }
+     .box2 .line2 {
+       border: 2px solid red;
+       width: 60px;
+     }
+     .box3 .line3 {
+       border: 2px solid red;
+       width: 60px;
+     }
+      
+    </style>
+</head>
+<body>
+   
+<header>
+    <div class="brand">
+        <h1>BrandName</h1>
+        </div>
+        <div class="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        </div>
+        <div class="login">
+              <ul>
+                <li class="log"><a href="#">Login</a></li>
+                <li class="btn"><a href="#"> JOIN US -></a></li>
+              </ul>
+        </div>
+</header>
+
+
+<main class="heropage">
+    <div class="main">
+                 <!-- text part -->
+<div class="welcome">
+    <h4>Welcome</h4>
+</div>
+
+<div class="leftside">
+    <h1 class="title">Best Learning <span>Oppertunities</span></h1>
+    <p class="content">We know how large object will act,<br>
+                but things on a small scale</p>
+</div>
+<br>
+<div class="button">
+    <a href="#" class="btn1"> Get Quote now</a>
+    <a href="#" class="btn2"> Learn now</a>
+</div>
+</div>
+
+                <!-- for image -->
+
+<div class="rightside">
+    <div class="child1"></div>
+    <div class="child2">
+        <img src="/Task/taskpic.avif" alt="img" width="280px" height="380px">
+    </div> 
+    <div class="child3">
+        <img src="/Task/taskpic2.jpg" alt="img2" width="200px" height="200px">
+    </div>
+</div>
+</main>
+<!--  box -->
+
+
+<div class="mainbox">
+    <div class="box1">
+        <h1  style="background-color: rgb(231, 142, 160);
+         width:fit-content;
+         border-radius:5px">📕</h1>
+        <h3>Books Liberary</h3>
+
+        <div class="line1"></div>
+
+        <p> The gradual accumulation of 
+           <br> information absolute 
+            atomic and 
+            <br>small-scale behaviour...
+        </p>
+    </div>
+     <div class="box2">
+        <h1
+        style="background-color: rgb(212, 131, 228);
+         width:fit-content;
+         border-radius:5px">📱</h1>
+        <h3>Marke Analysis</h3>
+
+        <div class="line2"></div>
+
+        <p> The gradual accumulation of 
+           <br> information absolute 
+            atomic and 
+            <br>small-scale behaviour...
+        </p>
+    </div>
+     <div class="box3">
+        <h1 
+        style="background-color: rgb(145, 143, 143);
+         width:fit-content;
+         border-radius:5px">📄</h1>
+        <h3>2.769 online courses</h3>
+
+        <div class="line3"></div>
+        
+        <p> The gradual accumulation of 
+           <br> information absolute 
+            atomic and 
+            <br>small-scale behaviour...
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
