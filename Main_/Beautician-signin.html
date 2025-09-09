@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beautician Sign-Up | BeautiMatch</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+     font-family: "Roboto Slab", serif;
+      background:  #efbcd162;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      /*background: white;*/
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      width: 450px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color:rgb(214, 55, 143);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: rgb(238, 74, 132);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color:rgb(220, 13, 113);
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 15px;
+      text-decoration: none;
+      color: #777;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Beautician Sign-Up</h2>
+ <form action="#" method="post">
+    <input type="text" name="name" placeholder="Full Name"  id="fname"required>
+    <input type="tel" name="phone" placeholder="Phone Number" id="phoneno" required>
+    <input type="email" name="email" placeholder=".....@gmail.com" id="email" required>
+    <input type="password" name="password" placeholder="Enter" id="password" required>
+    <input type="text" name="location" placeholder="Service Location" id="location" required>
+    <textarea name="bio" placeholder="Tell us about your style, skills, or experience (Bio)" id="bio"required></textarea>
+    <input type="text" name="services" placeholder="Services Offered (e.g. Bridal, Haircut, Facial)"  id="services"required>
+     <button type="submit" href="home.page.html">Create Beautician Profile</button>
+  </form>
+    
+  <a href="index.html" class="back-link">← Back </a>
+</div>
+
+</body>
+</html>

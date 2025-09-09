@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Class</title>
+    <script>
+        //variables of JS
+        /*
+         var a=10; ->Global level(read,write-changeable(mutable))
+         let a="durga";->local level (read,write-changeable(mutable))
+         let b=200;->local level (only read -not changable (immutable))
+         const pi=3.14;
+         */
+
+         //Datatypes
+              //primative
+                   /*
+                     // Numbers 1,2,3,4,5,6...n
+                   *var a=10 //integer value
+                   //string
+                   *var x="Durga";
+                        y='devi'
+                   //Boolean 
+                   *    true/false
+                   * vae x=10
+                   *"x is 10 or not" //true
+                   //undefine ?
+                   //null {}
+                   //sysmbols @,%,^
+                       * Digit[2n*3]
+                   */
+             //Non primitive /reference data type
+              //object = {}
+              //Array =["",'']
+              //functions(){}
+
+
+              // OBJECT ={}
+
+              var asuslap={
+                //key:values,//paird
+                    Brand: "Asus",
+                    Modal:"vivo2015md",
+                    Price:45000
+              }
+              console.log(asuslap) //calling full object{}
+              console.log(asuslap.Modal) //call marticular method called object literal method
+              console.log(`${asuslap.Brand} ${asuslap.Modal} ${asuslap.Price}`)//object distructing or template string
+
+             //ARRAY =["",'']
+             x=["Acer",20,0.2,55555.98857,'devi',"@","true"]
+             console.log(x);
+
+             //FUNCTION , functon methods 
+
+                 //1)Function Expression methods
+
+                    function expressionMethod(){
+                       let a=100;
+                        var b=50;
+                        const c=100;
+                        let d =a+b+c;
+                        return d; //Return is very important
+                    }
+                    console.log(expressionMethod());// note: call function name 
+              
+               //2) Arrow Function method
+                
+                    let myfunArrow =() =>{
+                        let a=500, b=600 ,z;
+                        z=a+b;
+                        return z;
+                    }
+                    console.log(myfunArrow());
+                
+              // 3) IIFE - Immediatly invoke function expression
+                    // let invoke=(functon sweet(){
+                       // return 
+                           //        })();   
+             
+             //4)Generated Method
+                      //function * mygenerate(){}
+
+             
+
+                      // output methods(4)
+                      //var ab=100;
+                      //let b=200;
+                            //1)console.log
+                                     //console.log(ab)
+                            //2)Alert
+                                      //alert(ab);
+                            //3) Window.alert(ab)  
+                            //4)document.write
+                                      //document.write(ab) -->it print in page (document indecate htmldoc)  
+/*function myCourse(){
+                const sla="Course provider";
+               document.write(sla)
+            }*/
+
+            //innerHTML
+            /*function myname(){
+                let x="hi friends";
+                let y=document.getElementById("mytitle")
+                y.innerHTML=x;
+            }*/
+
+   //DOM manipulating the elements
+        //Manipulation ==>updation
+        //Modification ==>changes
+    
+  //DOM JS Travese Elements(5)
+    /*document.getElementById();
+    document.getElementsByClassName(class name);
+    document.getElementsByName(name);
+    document.getElementsByTagName(tag name);
+    document.querySelector("#cor . ");
+    document.querySelectorAll();*/
+
+
+    // without parameter
+
+
+                function malar(){
+                    var a=10;
+                    var b=20;
+                    var c= a+b;
+                    return c;
+                }
+                console.log(malar());
+                let sathish =()=>{
+                    var a=20.20;
+                    var b=30;
+                    var c=a+b;
+                    return c;
+                }
+                console.log(sathish());
+                let vikey =()=>{
+                    let x=100, y=200, z;
+                    z=x+y;
+                    return z;
+                }
+                // alert(vikey());
+
+                 // with parameter or arguments or params
+                function addition(value1,value2){
+                    let sumofValues=value1+value2;
+                    return sumofValues;
+                }
+                console.log(addition(10,20));//malar
+                console.log(addition(20.20,30)); // sathish
+                console.log(addition(500,100));
+
+
+                let addzs=(value1,value2)=>{
+                    let sumofValues=value1+value2;
+                    return sumofValues;
+                }
+                console.log(addzs(999,333));
+                console.log(addzs('Durga  ','devi'));
+ 
+
+
+
+
+    </script>
+</head>
+<body>
+    <h1 id="mytitle"> Javascript class</h1>
+    <button>Click me</button>
+    <button>Click course</button>
+    
+</body>
+</html>

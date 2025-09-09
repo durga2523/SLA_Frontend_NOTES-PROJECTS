@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo of JS</title>
+</head>
+<body>
+    <section style="padding: 75px 80px;">
+        <button style="padding: 10px; border-radius: 50%;" onclick="durga()">-</button>
+        <button style="padding: 10px;" id="count">0</button>
+        <button style="padding: 10px; border-radius:50%;" onclick="incremental()">+</button>
+    </section>
+    <script>
+        // This creates a variable count and sets its starting value to 0.
+
+        let count=0;
+          
+        // This finds the HTML element with the id="count" and stores it in a variable named addCount.
+           
+        let addCount=document.getElementById('count');
+
+        /*This is a function named updateCount().
+➡️ It sets the text inside the HTML element (the <span>) to whatever the current value of count is.
+
+🧠 If count = 3, then this will show 3 on the page.*/
+
+           function updateCount(){
+                 addCount.textContent=count;
+           }
+           function incremental(){
+            count++;
+            // increase count by 1
+              updateCount();     
+    // update what we see in HTML
+           }
+           function durga(){
+            if(count>0){
+                count--;
+                // reduce count by 1 only if it's above 0
+                updateCount();   
+        // update the HTML
+            }
+           }
+    </script>
+</body>
+</html>

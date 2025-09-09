@@ -5,7 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DD portfolio</title>
     <link rel="stylesheet" href="style.css">
-   
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({
+        duration: 1200,
+        once: true
+      });
+    });
+    </script>
 </head>
 <body>
 <!-- header  -->
@@ -49,7 +58,7 @@
       
   <section id="home">
     <div class="Homepage">
-        <div class="homeleft">
+        <div class="homeleft" data-aos="fade-right">
             <h3 class="hii">
             <span>👋</span> Hii !
             </h3>
@@ -75,9 +84,9 @@
      <!-- <hr> -->
   <div id="about">
     <div class="about">
-<h1>About</h1>
+<h1 data-aos="fade-down">About</h1>
 
-<p>One of my first lessons didn’t come from a textbook — it came from curiosity. Whether I was fixing something broken, sketching ideas, or asking “why” when others said “because,” I’ve always loved to explore, learn, and build.
+<p data-aos="fade-up">One of my first lessons didn’t come from a textbook — it came from curiosity. Whether I was fixing something broken, sketching ideas, or asking “why” when others said “because,” I’ve always loved to explore, learn, and build.
 
 Beyond the world of code, I’m a natural creator. I enjoy hairdressing and grooming, love collecting old shells and glass pieces, and often bring my imagination to life through crafts and DIY projects. I'm always eager to learn something new — whether it’s a programming concept or a tiny artistic detail.
 
@@ -96,7 +105,7 @@ creative spark, and passion for learning to build something meaningful.
    <!-- <hr> -->
   <!-- page3===education -->
    <div id="education">
-    <div class="education">
+    <div class="education" data-aos="zoom-in">
         <h1>Education</h1>
         <table>
             <tr>
@@ -140,9 +149,9 @@ creative spark, and passion for learning to build something meaningful.
  <!-- page4 ----Academics -->
      <div id="academics">
         <div class="acadamics">
- <h1>Academic Achievements</h1>
+ <h1 data-aos="fade-up">Academic Achievements</h1>
 <div class="list">
-<dl >
+<dl  data-aos="fade-right">
     <dt>🏆 Best Student Award – 2023 </dt>
         
             <dd>Received the Best Student Award for outstanding academic performance and active participation in department activities.</dd>
@@ -150,7 +159,7 @@ creative spark, and passion for learning to build something meaningful.
     
 </dl>
 
-<dl >
+<dl  data-aos="fade-right">
     <dt>🎤 Event Coordinator – Technical Symposium </dt>
         
             <dd>Successfully coordinated technical and cultural events at college-level symposiums, improving leadership and organizational skills.</dd>
@@ -158,7 +167,7 @@ creative spark, and passion for learning to build something meaningful.
    
 </dl>
 
-<dl >
+<dl  data-aos="fade-right" >
     <dt>📌 Department Secretary – IT Department </dt>
         
             <dd>Led department-level initiatives, managed student engagement, and supported faculty in academic planning during 2023–24.</dd>
@@ -173,15 +182,12 @@ creative spark, and passion for learning to build something meaningful.
 
     <!-- page5 ---certifications -->
      <div id="certificates">
-        <div class="certifiction">
+        <div class="certifiction" data-aos="zoom-in-up">
             <h1>Certifications</h1>
        
 
             <table>
-                <!-- <tr>
-                    <th></th>
-                    <th></th>
-                </tr> -->
+               
                 <tr>
                     <td> Core Java  Smart </td>
                         
@@ -221,9 +227,9 @@ creative spark, and passion for learning to build something meaningful.
  
 
   <div class="experience">
-     <h1>Experience</h1> </div>
+     <h1 data-aos="fade-down">Experience</h1> </div>
     
- <div class="section">
+ <div id="internship" class="section" data-aos="fade-up">
  <h2>Internship </h2>
     <div class="card">
       <h3>Developer Intern – Imarticus Learning, Chennai</h3>
@@ -237,10 +243,11 @@ creative spark, and passion for learning to build something meaningful.
         <a href="/Mini_Project/certificates/Durga devi Imarticus.pdf" target="_blank">Click here</a>
       </ul>
     </div>
+ </div>
 
-    <h2>Projects</h2>
-
-    <div class="card project-list">
+    <div id="project" class="section" data-aos="fade-up">
+        <h2>Projects</h2>
+       <div class="card project-list">
       <h3>🚌 Bus Booking System (Java + MySQL)</h3>
       <ul>
         <li>Core Java + JDBC-based CRUD application.</li>
@@ -267,12 +274,12 @@ creative spark, and passion for learning to build something meaningful.
       <div id="skills">
    
         <div class="skill">
-            <h1>Skills</h1>
+            <h1 data-aos="fade-up">Skills</h1>
             <div class="techskills">
             <h2>Technical Skills</h2>
             </div>
             <div class="skill-containder">
-                <div class="skill-box">
+                <div class="skill-box" data-aos="flip-left">
                     <h3>Programming Languages</h3>
                     <ul>
                         <li>Core Java</li>
@@ -284,7 +291,7 @@ creative spark, and passion for learning to build something meaningful.
                     </ul>
                 </div>
                 
-                <div class="skill-box">
+                <div class="skill-box" data-aos="flip-left">
                     <h3>Frameworks & Libraries</h3>
                     <ul>
                         <li>JDBC(API / Library)</li>
@@ -292,14 +299,8 @@ creative spark, and passion for learning to build something meaningful.
                             
                     </ul>
                 </div>
-                <!-- <div class="skill-box">
-                    <h3>Databases</h3>
-                    <ul>
-                        <li>MySQL</li>
-                          
-                    </ul>
-                </div> -->
-                <div class="skill-box">
+      
+                <div class="skill-box" data-aos="flip-left">
                     <h3>Tools & IDEs </h3>
                     <ul>
                         <li>Eclipse</li>
@@ -320,18 +321,18 @@ creative spark, and passion for learning to build something meaningful.
   <h2>Soft Skills</h2></div>
 
   <div class="softskills-container">
-    <div class="softskill-card">
+    <div class="softskill-card"  data-aos="zoom-in">
       <p>🕒 Time Management</p>
        
     </div>
-    <div class="softskill-card">
+    <div class="softskill-card"  data-aos="zoom-in">
       <p>🔄 Adaptability</p>
     </div>
    
-    <div class="softskill-card">
+    <div class="softskill-card"  data-aos="zoom-in">
       <p>🤝 Team Collaboration</p>
     </div>
-    <div class="softskill-card">
+    <div class="softskill-card"  data-aos="zoom-in">
       <p>📘 Willingness to Learn</p>
     </div>
   </div>
@@ -342,11 +343,11 @@ creative spark, and passion for learning to build something meaningful.
 <section id="resume">
     <div class="resume">
        
-        <div class="btn">
-          <a href="/Mini_Project/certificates/Durga devi Professional Resume (1).pdf" download  target="_blank" >
+        <div class="btn"  data-aos="zoom-in">
+          <a href="/Mini_Project/certificates/Durgadevi_resumeofficialone.pdf" download  target="_blank" >
              ⬇️Download my Resume
         </a>
-      <a href="/Mini_Project/certificates/Durga devi Professional Resume (1).pdf" target="_blank" >
+      <a href="/Mini_Project/certificates/Durgadevi_resumeofficialone.pdf" target="_blank" >
   👁️ View My Resume
 </a>
 </div>

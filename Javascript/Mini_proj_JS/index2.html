@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imgs/favicon.png" type="image/x-icon">
+    <title>
+        Contact us
+    </title>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+             font-family: "Roboto Condensed", sans-serif;
+        }
+        header{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .logo{
+ padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo img{
+            width: 80px;
+            padding: 10px;
+            margin: 5px;
+        }
+        .menutoggle{
+            display: none;
+        }
+
+
+        .menus ul li{
+            list-style-type: none;
+            display: inline-block;
+            padding: 10px;
+        }
+        .menus ul li:hover{
+            background-color: rgb(16, 4, 27);
+            transition: all 0.5s ease-in-out;
+        }
+        .menus ul li a{
+            text-decoration: none;
+            color: blueviolet;
+            font-weight: 700;
+        }
+
+
+        /* contact section */
+        .contact{
+            padding: 75px 60px;
+            background-color: beige;
+        }
+        .mainbox{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .smallbox{
+ background: aliceblue;
+            padding: 20px 25px;
+            margin: 10px;
+            text-align: center;
+            width: 230px;
+        }
+        .smallbox i{
+            font-size: 36px;
+            padding: 10px;
+        }
+        .smallbox h4{
+            padding: 10px;
+        }
+
+
+        .inputs input,.inputs textarea{
+            padding: 10px 15px;
+            margin: 5px;
+            width: 100%;
+        }
+        .btnsubmit{
+            padding: 10px 20px;
+            margin: 5px 10px;
+            background: blanchedalmond;
+            border: 1px solid;
+        }
+        .btnsubmit:hover{
+            background-color: bisque;
+            color: blueviolet;
+            font-weight: 600;
+            transition: all 0.5s ease-in-out;
+        }
+        .rightpart{
+            width: 600px;
+            padding: 10px;
+            margin: 10px;
+        }
+        .contact{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+        footer{
+            padding: 75px 60px;
+            background-color: rgba(32, 31, 31, 0.721);
+            color: #fff;
+            font-weight: 800;
+            text-align: center;
+        }
+        footer a{
+            color: #fff;
+            text-decoration: none;
+        }
+        footer a:hover{
+            font-weight: 500;
+            color: rgb(186, 150, 220);
+        }
+        /* validation purpose */
+        .inputs .error {
+            color: red;
+            font-size: 13px;
+            padding: 5px;
+            font-weight: 600;
+        }
+        .inputs input.errors,
+        .inputs textarea.errors{
+            border: 1px solid red;
+        }
+        /* mobile repossive */
+            @media (min-width:320px) and (max-width:480px){
+                header{
+                    display: block;
+                    position: relative;
+                }
+                .menutoggle{
+                    display: block;
+                }
+                .menutoggle i{
+                    font-size: 36px;
+                    padding: 10px;
+                }
+ .logo{
+                    justify-content: space-between;
+                }
+                .menus ul li{
+                    display: block;
+                }
+                .menus{
+                    background-color: bisque;
+                    position: absolute;
+                    width: 100%;
+                    left: -98%;
+                }
+                .menus.open{
+                    left: 0;
+                }  
+                .mainbox{
+                    display: block;
+                }
+                .contact{
+                    display: block;
+                }
+                .rightpart{
+                    width: 100%;
+                }
+                .smallbox{
+                    width: 100%;
+                }
+            }
+    </style>
+</head>
+<body>
+        <header>
+            <div class="logo">
+                <a href="#"><img src="imgs/favicon.png" alt="logo"></a>
+                <div class="menutoggle" id="mobiletoggle">
+                    <i class='bxr  bx-menu-wider'  ></i>
+                </div>
+            </div>
+            <div class="menus" id="menusss">
+                <ul>
+ <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">service</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+        <section class="contact">  
+            <div class="leftpart">
+                <div class="mainbox">
+                    <div class="smallbox">
+                        <i class='bxr  bx-location-pin'  ></i>
+                        <h4>Lorem ipsum dolor sit amet</h4>
+                        <p>Lorem ipsum dolor</p>
+                    </div>
+                    <div class="smallbox">
+                        <i class='bxr  bx-send'  ></i>  
+                        <h4>Lorem ipsum dolor sit amet</h4>
+                        <p>Lorem ipsum dolor</p>
+                    </div>
+                </div>
+                <div class="mainbox">
+                    <div class="smallbox">
+                        <i class='bxr  bx-location-pin'  ></i>
+                        <h4>Lorem ipsum dolor sit amet</h4>
+                        <p>Lorem ipsum dolor</p>
+                    </div>
+                    <div class="smallbox">
+                        <i class='bxr  bx-send'  ></i>  
+                        <h4>Lorem ipsum dolor sit amet</h4>
+                        <p>Lorem ipsum dolor</p>
+                    </div>
+                </div>
+            </div>
+            <div class="rightpart">
+                <form id="contactform" novalidate>
+                    <div class="inputs">
+                        <input type="text" name="username" id="username" placeholder="Enter your Name" required>
+   <div class="error" id="error-name"></div>
+                     </div>
+                    <div class="inputs">
+                        <input type="email" name="usermai" id="usermail" placeholder="Enter your Email">
+                         <div class="error" id="error-mail"></div>
+                    </div>
+                    <div class="inputs">
+                        <input type="tel" name="usernumber" id="usernumber" placeholder="Enter your Number">
+                         <div class="error" id="error-number"></div>
+                     </div>
+                    <div class="inputs">
+                         <textarea name="usercomments" id="usercomments" cols="30" rows="10"></textarea>
+                         <div class="error" id="error-feed"></div>
+                    </div>
+                    <button type="submit" class="btnsubmit">Register</button>
+                </form>
+            </div>
+        </section>
+        <footer>
+            <p>All rights are reserved by @ <a href="@">sample@gmail.com</a></p>
+        </footer>
+
+
+
+
+        <script>
+            let togglemenu = document.getElementById('mobiletoggle');
+            let menulink = document.getElementById('menusss');
+            togglemenu.addEventListener("click",()=>{
+                menulink.classList.toggle('open');
+                // menulink.classList.add('bx-x');
+            })
+
+
+
+
+
+
+
+
+        // simple validation
+            // let myform = document.getElementById('contactform');
+      // myform.addEventListener("submit",(event)=>{
+            //     event.preventDefault();
+            //     // carry the datas
+            //     let fullname = document.getElementById('username').value;
+            //     let fullmail =document.getElementById('usermail').value;
+            //     let mobilenum = document.getElementById("usernumber").value;
+            //     let usercomments = document.getElementById("usercomments").value;
+            //     // basic validation
+            //     if(!fullmail || !mobilenum || !usercomments){
+            //         alert('please fill all feild');
+            //     }
+            //     // display the data in console
+            //     console.log(fullname);
+            //     console.log(fullmail);
+            //     console.log(mobilenum);
+            //     console.log(usercomments);
+
+
+            //     // reset data
+            //     myform.reset();
+            // })
+
+
+            // initizing the form data
+            let myData = document.getElementById("contactform");
+            myData.addEventListener("submit",(e)=>{
+                e.preventDefault();
+
+
+                // carry the form data
+                let username = document.getElementById("username");
+                let useremail = document.getElementById("usermail");
+                let usermobile = document.getElementById('usernumber');
+                let usercomments = document.getElementById("usercomments");
+                // show error in the web page
+                // document.getElementById("error-ms");
+                // document.getElementsByClassName("error")
+                document.querySelectorAll(".error").forEach(er => er.textContent="");
+                document.querySelectorAll(".errors").forEach(er =>er.classList.remove("error"));
+  // this valaidation part
+                let valid =true;
+                if(username.value.trim() === ""){
+                    document.getElementById("error-name").textContent="please fill Your name";
+                    username.classList.add("error");
+                    valid=false;
+                }
+                const emailsyndex=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if(!emailsyndex.test(useremail.value.trim())){
+                    document.getElementById("error-mail").textContent="please fill your correct mail id";
+                    useremail.classList.add("error");
+                    valid=false;
+                }
+                const phonePattern = /^[6-9]\d{9}$/;
+                if(!phonePattern.test(usermobile.value.trim())){
+                    document.getElementById("error-number").textContent="please fill correct mobile number";
+                    usermobile.classList.add("error");
+                    valid=false;
+                }
+                if(usercomments.value.trim().length >10){
+                    document.getElementById("error-feed").textContent="please write max 10 words";
+                    usercomments.classList.add("error");
+                    valid=false;
+                }
+                if (valid) {
+            const data = {
+                name: username.value.trim(),
+                email: usermail.value.trim(),
+                mobile: usernumber.value.trim(),
+                comments: usercomments.value.trim()
+            };
+                console.log(data);
+                window.alert("form submitted successfully");
+                document.getElementById("contactform").reset();
+        }
+  })
+        </script>
+</body>
+</html>
+
+
