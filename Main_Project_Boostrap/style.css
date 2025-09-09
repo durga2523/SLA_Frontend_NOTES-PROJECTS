@@ -51,8 +51,65 @@
 }
 
 
+.propertyrate h4{
+    background-color:  #f847128f;;
+    font-size: 26px;
+    padding: 10px;
+    color: #fff;
+}
+.propertyrate h3{
+    color: #f84712;
+    font-weight: 900;
+    padding: 10px;
+}
+.propertycard{
+    padding: 25px;
+    background-color: aliceblue;
+}
+.propertycard img{
+    width: 100%;
+    height: 300px;
+}
+
+
+.contactsection{
+    height: 150vh;
+}
+.contactsectioninne{
+    background-image: url("assets/video-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    
+}
+.contactformpart{
+    position: absolute;
+        top: 200px;
+    left: 145px;
+    width: 80%;
+}
+.icongrp i{
+    color: #f84712;
+    font-size: 56px;
+    padding: 10px;
+}
+.mobcal{
+    padding: 10px;
+    background-color: aliceblue;
+    box-shadow: #f84712;
+    margin: 10px;
+}
 @media (min-width:320px) and (max-width:480px) {
     .bestcircl{
         left: 50px;
     }
+    .contactformpart{
+    left: 0;
+    width: inherit;
+    padding: 10px;
+}
+    .contactsection{
+    height: 295vh;
+}
 }

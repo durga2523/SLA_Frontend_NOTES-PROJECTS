@@ -1,157 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Form Validation</title>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
   <style>
     body {
-      background-color: rgb(109, 18, 18);
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-
-    .Form-container {
+      background-color: #8B0015; /* Deep red background */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
       display: flex;
       justify-content: center;
       align-items: center;
+      height: 100vh;
     }
 
-    .Form-container .form {
+    .container {
       background-color: white;
-      padding: 61px;
-      margin: 20vh;
-      width: 30%;
+      padding: 30px;
+      border-radius: 8px;
+      width: 350px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
     }
 
-    .Form-container .form input {
-      color: black;
+    h2 {
+      color: #fff;
+      margin-left: 30px;
+    }
+
+    form input {
       width: 100%;
       padding: 10px;
       margin-top: 10px;
       margin-bottom: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
       transition: 0.3s;
-    }
-
-    .Form-container .form label {
-      color: gray;
     }
 
     .error {
       color: red;
       font-size: 14px;
       display: none;
-      margin-bottom: 5px;
     }
 
     .invalid {
-      border: 2px solid red;
+      border: 1.5px solid red;
     }
 
-    .Form-container .form button {
-      background-color: rgb(243, 243, 158);
-      color: black;
-      margin-left: 80%;
+    button {
+      margin-top: 15px;
       padding: 10px;
-      width: 30%;
-      font-weight: bold;
+      background-color: #F2D16B;
+      border: none;
       cursor: pointer;
+      width: 100%;
+      font-weight: bold;
     }
 
-    .text-container {
-      color: white;
+    .right-panel {
+      color: #fff;
+      margin-left: 40px;
     }
 
-    .text-container h1 {
-      font-size: 50px;
-    }
-
-    .text-container h2 {
-      font-size: 40px;
+    .form-wrapper {
+      display: flex;
+      align-items: center;
     }
   </style>
 </head>
 <body>
-  <div class="Form-container">
-    <div class="form">
-      <form onsubmit="return validateForm()" id="form-validation">
-        <input type="text" placeholder="Add username" id="username" />
-        <div class="error" id="usernameError">Username is required</div>
-        <label>Username</label><br />
 
-        <input type="email" placeholder="abc@gmail.com" id="email" />
-        <div class="error" id="emailError">Valid email is required</div>
-        <label>Email</label><br />
+<div class="form-wrapper">
+  <div class="container">
+    <form id="registerForm" onsubmit="return validateForm()">
+      <input type="text" id="username" placeholder="Add username">
+      <div class="error" id="usernameError">Username is required</div>
 
-        <input type="password" placeholder="......" id="password" />
-        <div class="error" id="passwordError">Password must be at least 6 characters</div>
-        <label for="password">Password</label><br />
+      <input type="email" id="email" placeholder="abc@gmail.com">
+      <div class="error" id="emailError">Valid email is required</div>
 
-        <input type="password" placeholder="......" id="cpassword" />
-        <div class="error" id="cpasswordError">Passwords must match</div>
-        <label for="cpassword">Confirm Password</label><br />
+      <input type="password" id="password" placeholder="Password">
+      <div class="error" id="passwordError">Password must be at least 6 characters</div>
 
-        <button type="submit">Submit</button>
-      </form>
-    </div>
-    <div class="text-container">
-      <h1><b>Registration <br />Form</b></h1>
-      <h2>Join Now</h2>
-    </div>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <div class="error" id="confirmError">Passwords do not match</div>
+
+      <button type="submit">Submit</button>
+    </form>
   </div>
 
-  <script>
-    function validateForm() {
-      let isValid = true;
+  <div class="right-panel">
+    <h2>Registration Form</h2>
+    <p>Join Now</p>
+  </div>
+</div>
 
-      let username = document.getElementById("username");
-      let email = document.getElementById("email");
-      let password = document.getElementById("password");
-      let cpassword = document.getElementById("cpassword");
+<script>
+function validateForm() {
+  let isValid = true;
 
-      let usernameError = document.getElementById("usernameError");
-      let emailError = document.getElementById("emailError");
-      let passwordError = document.getElementById("passwordError");
-      let cpasswordError = document.getElementById("cpasswordError");
+  const username = document.getElementById("username");
+  const email = document.getElementById("email");
+  const password = document.getElementById("password");
+  const confirmPassword = document.getElementById("confirmPassword");
 
-      // Reset all fields
-      [username, email, password, cpassword].forEach((input) =>
-        input.classList.remove("invalid")
-      );
-      [usernameError, emailError, passwordError, cpasswordError].forEach(
-        (error) => (error.style.display = "none")
-      );
+  const usernameError = document.getElementById("usernameError");
+  const emailError = document.getElementById("emailError");
+  const passwordError = document.getElementById("passwordError");
+  const confirmError = document.getElementById("confirmError");
 
-      // Validate username
-      if (username.value.trim() === "") {
-        username.classList.add("invalid");
-        usernameError.style.display = "block";
-        isValid = false;
-      }
+  // Reset all
+  [username, email, password, confirmPassword].forEach(field => field.classList.remove("invalid"));
+  [usernameError, emailError, passwordError, confirmError].forEach(error => error.style.display = "none");
 
-      // Validate email
-      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
-      if (!email.value.match(emailPattern)) {
-        email.classList.add("invalid");
-        emailError.style.display = "block";
-        isValid = false;
-      }
+  if (username.value.trim() === "") {
+    username.classList.add("invalid");
+    usernameError.style.display = "block";
+    isValid = false;
+  }
 
-      // Validate password
-      if (password.value.length < 6) {
-        password.classList.add("invalid");
-        passwordError.style.display = "block";
-        isValid = false;
-      }
+  const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+  if (!email.value.match(emailPattern)) {
+    email.classList.add("invalid");
+    emailError.style.display = "block";
+    isValid = false;
+  }
 
-      // Validate confirm password
-      if (password.value !== cpassword.value || cpassword.value === "") {
-        cpassword.classList.add("invalid");
-        cpasswordError.style.display = "block";
-        isValid = false;
-      }
+  if (password.value.length < 6) {
+    password.classList.add("invalid");
+    passwordError.style.display = "block";
+    isValid = false;
+  }
 
-      return isValid;
-    }
-  </script>
+  if (password.value !== confirmPassword.value || confirmPassword.value === "") {
+    confirmPassword.classList.add("invalid");
+    confirmError.style.display = "block";
+    isValid = false;
+  }
+
+  return isValid;
+}
+</script>
+
 </body>
 </html>
